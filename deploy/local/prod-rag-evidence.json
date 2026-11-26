@@ -1,0 +1,70 @@
+{
+    "executionId":  "d6cbce56-800f-4b71-9081-736c988c8e6a",
+    "ecdFile":  "ecds-teste/ERRO_01_CNPJ_INVALIDO.txt",
+    "sofia":  {
+                  "status":  "parcial",
+                  "qtdAchados":  2,
+                  "analise":  "Foram identificadas 2 inconsistência(s) na validação ECD.",
+                  "observacoes":  [
+                                      "executionId=d6cbce56-800f-4b71-9081-736c988c8e6a",
+                                      "layout=LECD",
+                                      "manual=ECD-L9-2026-05"
+                                  ]
+              },
+    "validationStatus":  {
+                             "executionId":  "d6cbce56-800f-4b71-9081-736c988c8e6a",
+                             "status":  "Completed",
+                             "submittedAt":  "2026-11-10T15:40:50.963716+00:00",
+                             "detectedLayoutVersion":  "LECD",
+                             "detectedPeriod":  {
+                                                    "start":  "2025-01-01",
+                                                    "end":  "2025-12-31"
+                                                },
+                             "progress":  {
+                                              "phase":  "Completed",
+                                              "percent":  100
+                                          },
+                             "summary":  {
+                                             "recordsAnalyzed":  21,
+                                             "rulesExecuted":  14,
+                                             "findingsCount":  2,
+                                             "pendingMandatoryRules":  0
+                                         },
+                             "manualVersionUsed":  "ECD-L9-2026-05",
+                             "operational":  {
+                                                 "correlationId":  "ebb61e9958654ab494ac16b9061959d9",
+                                                 "durationMs":  3735,
+                                                 "llmUsageSummary":  null
+                                             }
+                         },
+    "limitations":  [
+                        "Regras SAMPLE (ECD-SAMPLE-*) não são normativas oficiais.",
+                        "Validação de conteúdo parcial (ECD-CONTENT-001..012); demais verificações da matriz V1 pendentes."
+                    ],
+    "skippedValidations":  [
+                               {
+                                   "ruleId":  "ECD-V1-MATRIZ",
+                                   "reason":  "Matriz de leiautes V1 e catálogo normativo RFB ainda não implementado."
+                               }
+                           ],
+    "requiresHumanReview":  true,
+    "summaryNarrative":  "O relatório apresenta duas inconsistências graves: um CNPJ inválido no registro 0000 e divergência na contagem de registros no Bloco I, indicando problemas estruturais que requerem revisão manual.",
+    "ragReferences":  [
+                          {
+                              "findingTitle":  "1 CNPJ(s) inválido(s).",
+                              "ruleId":  "ECD-CONTENT-001",
+                              "severity":  "High",
+                              "chunkId":  null,
+                              "manualVersion":  null,
+                              "hierarchyPath":  null
+                          },
+                          {
+                              "findingTitle":  "2 inconsistência(s) em contadores de bloco/arquivo.",
+                              "ruleId":  "ECD-CONTENT-011",
+                              "severity":  "High",
+                              "chunkId":  null,
+                              "manualVersion":  null,
+                              "hierarchyPath":  null
+                          }
+                      ]
+}

@@ -1,0 +1,108 @@
+{
+  "ECD_001_A2aEnvelope": {
+    "jsonrpc": "2.0",
+    "id": "sample",
+    "result": {
+      "kind": "task",
+      "id": "task-1c13cda5513b413d84d2b4a42349ce2d",
+      "contextId": "ctx-ebddea5076344d12b961c1a8df0de00f",
+      "status": {
+        "state": "completed"
+      },
+      "artifacts": [
+        {
+          "artifactId": "art-1c13cda5513b413d84d2b4a42349ce2d",
+          "name": "analise-sofia-v1",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "{\u0022versaoContrato\u0022:\u00221.0\u0022,\u0022idExecucao\u0022:\u0022ebddea50-7634-4d12-b961-c1a8df0de00f\u0022,\u0022idSolicitacao\u0022:\u00221c13cda5-513b-413d-84d2-b4a42349ce2d\u0022,\u0022agente\u0022:{\u0022idAgente\u0022:\u0022agente-validacao-ecd\u0022,\u0022nome\u0022:\u0022Agente Valida\\u00E7\\u00E3o ECD\u0022},\u0022status\u0022:\u0022concluido\u0022,\u0022analise\u0022:\u0022Nenhuma inconsist\\u00EAncia detectada nas regras ativas do cat\\u00E1logo.\u0022,\u0022achados\u0022:[],\u0022observacoes\u0022:[\u0022executionId=5b115d2c-9de3-4bb7-ab63-ba46f5e67b97\u0022,\u0022layout=LECD\u0022,\u0022manual=ECD-L9-2026-05\u0022]}"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ECD_001_ResultadoAnaliseSofia": {
+    "versaoContrato": "1.0",
+    "idExecucao": "ebddea50-7634-4d12-b961-c1a8df0de00f",
+    "idSolicitacao": "1c13cda5-513b-413d-84d2-b4a42349ce2d",
+    "agente": {
+      "idAgente": "agente-validacao-ecd",
+      "nome": "Agente Valida\u00E7\u00E3o ECD"
+    },
+    "status": "concluido",
+    "analise": "Nenhuma inconsist\u00EAncia detectada nas regras ativas do cat\u00E1logo.",
+    "achados": [],
+    "observacoes": [
+      "executionId=5b115d2c-9de3-4bb7-ab63-ba46f5e67b97",
+      "layout=LECD",
+      "manual=ECD-L9-2026-05"
+    ]
+  },
+  "ERRO_04_A2aEnvelope": {
+    "jsonrpc": "2.0",
+    "id": "sample",
+    "result": {
+      "kind": "task",
+      "id": "task-45882083b64746348892d9b8a2979064",
+      "contextId": "ctx-b5672a951ee34532980f237d65c572a3",
+      "status": {
+        "state": "completed"
+      },
+      "artifacts": [
+        {
+          "artifactId": "art-45882083b64746348892d9b8a2979064",
+          "name": "analise-sofia-v1",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "{\u0022versaoContrato\u0022:\u00221.0\u0022,\u0022idExecucao\u0022:\u0022b5672a95-1ee3-4532-980f-237d65c572a3\u0022,\u0022idSolicitacao\u0022:\u002245882083-b647-4634-8892-d9b8a2979064\u0022,\u0022agente\u0022:{\u0022idAgente\u0022:\u0022agente-validacao-ecd\u0022,\u0022nome\u0022:\u0022Agente Valida\\u00E7\\u00E3o ECD\u0022},\u0022status\u0022:\u0022parcial\u0022,\u0022analise\u0022:\u0022Foram identificadas 2 inconsist\\u00EAncia(s) na valida\\u00E7\\u00E3o ECD.\u0022,\u0022achados\u0022:[{\u0022idAchado\u0022:\u0022685401484e3445b79ffb20298d4fa76f\u0022,\u0022descricao\u0022:\u00221 refer\\u00EAncia(s) a conta inexistente.\u0022,\u0022idDocumentos\u0022:[\u0022ERRO_04_CONTA_INEXISTENTE\u0022],\u0022evidencias\u0022:[\u0022Conta \\u00279.9.9\\u0027 n\\u00E3o cadastrada no plano I050.\u0022],\u0022severidade\u0022:\u0022alta\u0022},{\u0022idAchado\u0022:\u0022c14dbc87d7f5436bba52ab8ec5f6bc02\u0022,\u0022descricao\u0022:\u00222 inconsist\\u00EAncia(s) em contadores de bloco/arquivo.\u0022,\u0022idDocumentos\u0022:[\u0022ERRO_04_CONTA_INEXISTENTE\u0022],\u0022evidencias\u0022:[\u0022I990 declara 15 registros no Bloco I, contagem efetiva=13.\u0022],\u0022severidade\u0022:\u0022alta\u0022}],\u0022observacoes\u0022:[\u0022executionId=8086edc2-9f4a-4593-9075-9d24a22fbd8c\u0022,\u0022layout=LECD\u0022,\u0022manual=ECD-L9-2026-05\u0022,\u0022rag=ECD-L9-2026-05:Cap\\u00EDtulo 3 \\u2013 Blocos e Registros da ECD \\u2013 Leiaute 9 \\u2013 A partir do Ano-Calend\\u00E1rio 2020 \\u003E REGISTRO I050: PLANO DE CONTAS (parte 5)\u0022]}"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ERRO_04_ResultadoAnaliseSofia": {
+    "versaoContrato": "1.0",
+    "idExecucao": "b5672a95-1ee3-4532-980f-237d65c572a3",
+    "idSolicitacao": "45882083-b647-4634-8892-d9b8a2979064",
+    "agente": {
+      "idAgente": "agente-validacao-ecd",
+      "nome": "Agente Valida\u00E7\u00E3o ECD"
+    },
+    "status": "parcial",
+    "analise": "Foram identificadas 2 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "achados": [
+      {
+        "idAchado": "685401484e3445b79ffb20298d4fa76f",
+        "descricao": "1 refer\u00EAncia(s) a conta inexistente.",
+        "idDocumentos": [
+          "ERRO_04_CONTA_INEXISTENTE"
+        ],
+        "evidencias": [
+          "Conta \u00279.9.9\u0027 n\u00E3o cadastrada no plano I050."
+        ],
+        "severidade": "alta"
+      },
+      {
+        "idAchado": "c14dbc87d7f5436bba52ab8ec5f6bc02",
+        "descricao": "2 inconsist\u00EAncia(s) em contadores de bloco/arquivo.",
+        "idDocumentos": [
+          "ERRO_04_CONTA_INEXISTENTE"
+        ],
+        "evidencias": [
+          "I990 declara 15 registros no Bloco I, contagem efetiva=13."
+        ],
+        "severidade": "alta"
+      }
+    ],
+    "observacoes": [
+      "executionId=8086edc2-9f4a-4593-9075-9d24a22fbd8c",
+      "layout=LECD",
+      "manual=ECD-L9-2026-05",
+      "rag=ECD-L9-2026-05:Cap\u00EDtulo 3 \u2013 Blocos e Registros da ECD \u2013 Leiaute 9 \u2013 A partir do Ano-Calend\u00E1rio 2020 \u003E REGISTRO I050: PLANO DE CONTAS (parte 5)"
+    ]
+  }
+}

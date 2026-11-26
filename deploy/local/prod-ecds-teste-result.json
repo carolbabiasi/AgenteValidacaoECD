@@ -1,0 +1,3433 @@
+﻿[
+  {
+    "arquivo": "PVA_REGRA_CAMPOS_SALDOS_PERIODICOS_DIFERENTE_ZERO_ERRO.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 11452,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 4,
+    "severidades": "alta=3, media=1",
+    "achados": [
+      {
+        "idAchado": "11514ed2505442a78a5114d0f12ea688",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "85f85807eb434389af8b4aa9265b2013",
+        "severidade": "media",
+        "descricao": "Sem I157 filho, I155 deve ter ao menos um valor de saldo/movimento diferente de zero."
+      },
+      {
+        "idAchado": "a880ee5894794c62aefb46bf4c65972a",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "c37244f069404217a86b0adb583272da",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      }
+    ],
+    "analise": "Foram identificadas 4 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "8a1f4e9a-0f11-496b-940a-b96933b1a43f",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_CAMPOS_SALDOS_PERIODICOS_DIFERENTE_ZERO_OK.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 6108,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 6,
+    "severidades": "alta=6",
+    "achados": [
+      {
+        "idAchado": "465600ad471147e5999cb32c2b8d9d66",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "60e70bf5f124401a9c68e4c2d67d5de6",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "91d1d9d2d4d3410599adcee0185dfe7f",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "b6e650defdf84aed9b8e2073ccb4d700",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "be7e45c6cae349888ba019058c16f54f",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "f56fb350ae7d461e9163575a33a117ec",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      }
+    ],
+    "analise": "Foram identificadas 6 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "cb2e3a53-7561-4d64-8c66-ed29e1fbb380",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_COD_CTA_DT_RES_DUPLICIDADE_ERRO.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 8167,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 5,
+    "severidades": "alta=5",
+    "achados": [
+      {
+        "idAchado": "0865df5338cc44da9a5755130cb686d4",
+        "severidade": "alta",
+        "descricao": "Na data de encerramento, a soma dos VL_SLD_FIN das contas de resultado (I155) deve ser igual a zero."
+      },
+      {
+        "idAchado": "70e7bad00187468594a4c93e3ec96ac1",
+        "severidade": "alta",
+        "descricao": "Para a mesma DT_RES (I350), COD_CTA \u002B COD_CCUS (I355) devem ser \u00FAnicos."
+      },
+      {
+        "idAchado": "b5ec4846a68e4014aee304bb21f9f58e",
+        "severidade": "alta",
+        "descricao": "Com I350 (DT_RES) informado, deve existir lan\u00E7amento de encerramento no I200 (IND_LCTO=E) na mesma data, para escritura\u00E7\u00F5es G ou R."
+      },
+      {
+        "idAchado": "c991e94a617348ae94ae5b2c21b2ebde",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "d5c6f226447241ee976164671ec794bb",
+        "severidade": "alta",
+        "descricao": "A soma dos lan\u00E7amentos tipo E por data e conta deve igualar VL_CTA (I355), com IND_DC invertido, para escritura\u00E7\u00F5es G ou R."
+      }
+    ],
+    "analise": "Foram identificadas 5 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "ef86c5cd-470d-453b-a91d-d14ebd34857d",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_COD_CTA_DT_RES_DUPLICIDADE_OK.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 6264,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 4,
+    "severidades": "alta=4",
+    "achados": [
+      {
+        "idAchado": "41a6c76a2fde4b69b7e0857cc0c1b031",
+        "severidade": "alta",
+        "descricao": "Contador de bloco ou de arquivo n\u00E3o confere."
+      },
+      {
+        "idAchado": "e87d321677554f99bdf0865edfe04fb8",
+        "severidade": "alta",
+        "descricao": "A soma dos lan\u00E7amentos tipo E por data e conta deve igualar VL_CTA (I355), com IND_DC invertido, para escritura\u00E7\u00F5es G ou R."
+      },
+      {
+        "idAchado": "3456c4c50d69484cbbc7fd01f05cbd72",
+        "severidade": "alta",
+        "descricao": "Na data de encerramento, a soma dos VL_SLD_FIN das contas de resultado (I155) deve ser igual a zero."
+      },
+      {
+        "idAchado": "fcc1d9e4b18d4d98be307f1e9ec8af2d",
+        "severidade": "alta",
+        "descricao": "Com I350 (DT_RES) informado, deve existir lan\u00E7amento de encerramento no I200 (IND_LCTO=E) na mesma data, para escritura\u00E7\u00F5es G ou R."
+      }
+    ],
+    "analise": "Foram identificadas 4 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "5728d6c4-eddc-4b74-b2e8-713a2c7db8e8",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_CONTA_C155_INEXISTENTE_I155_ERRO.txt",
+    "kb": 0.6,
+    "tentativas": 1,
+    "ms": 9147,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 6,
+    "severidades": "alta=5, media=1",
+    "achados": [
+      {
+        "idAchado": "09fd47ddb7134b6f83a525c38b7082af",
+        "severidade": "alta",
+        "descricao": "C155 com saldo nas hip\u00F3teses do manual exige I155; cen\u00E1rio 4 exige I157."
+      },
+      {
+        "idAchado": "2e034dfdbcd84ed5b0032fa9477ea704",
+        "severidade": "alta",
+        "descricao": "Com recupera\u00E7\u00E3o e sem mudan\u00E7a de plano, I155 deve existir no C155."
+      },
+      {
+        "idAchado": "4b1fe530e7ab4b1696e706e60c7aead5",
+        "severidade": "media",
+        "descricao": "Sem I157 filho, I155 deve ter ao menos um valor de saldo/movimento diferente de zero."
+      },
+      {
+        "idAchado": "5f23b00746e6498fb644c1addffaffad",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "610f039ca0d84c2795deb90e5679c66f",
+        "severidade": "alta",
+        "descricao": "Data em formato inv\u00E1lido no arquivo."
+      },
+      {
+        "idAchado": "ba39e10c2cbb4f329e416ea3f183e13e",
+        "severidade": "alta",
+        "descricao": "2 contas com superior inexistente no plano."
+      }
+    ],
+    "analise": "Foram identificadas 6 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "6b0f5bed-6c79-4ad6-a98e-725ab58b1c66",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870",
+      "Refer\u00EAncia no manual: Documento (parte 3)"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_CONTA_I155_INEXISTENTE_C155_ERRO.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 6237,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 6,
+    "severidades": "alta=5, media=1",
+    "achados": [
+      {
+        "idAchado": "1ce02ce861c748c581990090fdb80719",
+        "severidade": "alta",
+        "descricao": "Com recupera\u00E7\u00E3o e sem mudan\u00E7a de plano, I155 deve existir no C155."
+      },
+      {
+        "idAchado": "33c8388bf1644d6b87c68ba43bd9236d",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "51e1227025d149fea255181025a72054",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "56e97900a45d4c1aa1833a9be736c37f",
+        "severidade": "alta",
+        "descricao": "Data em formato inv\u00E1lido no arquivo."
+      },
+      {
+        "idAchado": "beb29855bb054c5bb0b78a93fa3c2823",
+        "severidade": "media",
+        "descricao": "Sem I157 filho, I155 deve ter ao menos um valor de saldo/movimento diferente de zero."
+      },
+      {
+        "idAchado": "f38e610a352a4eca84707cc5e4893f41",
+        "severidade": "alta",
+        "descricao": "C155 com saldo nas hip\u00F3teses do manual exige I155; cen\u00E1rio 4 exige I157."
+      }
+    ],
+    "analise": "Foram identificadas 6 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "600eff95-7274-4708-9183-a160a9a421f6",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_CONTA_I155_INEXISTENTE_C155_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 7144,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 5,
+    "severidades": "alta=5",
+    "achados": [
+      {
+        "idAchado": "402a45dbeb38489592d40e5eb1fd2b22",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "92004f8f48ef49d8b85f5c265c273c4c",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "d71628bb692d418fa11fe2d4732cd8fd",
+        "severidade": "alta",
+        "descricao": "Data em formato inv\u00E1lido no arquivo."
+      },
+      {
+        "idAchado": "e8a865dd628b4f9798ab411d3afd885d",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "ee2b8a799b844b1695fc5ee65659c84b",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      }
+    ],
+    "analise": "Foram identificadas 5 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "21da6411-053e-426f-b378-b35ef79c7a99",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_CONTA_I157_INEXISTENTE_ERRO.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 6115,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 7,
+    "severidades": "alta=7",
+    "achados": [
+      {
+        "idAchado": "01f8b598e226439aa45a03ab615830e6",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "04b1a1c1612446f3bbce215d59f4a9b0",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "5493c2aba17049e19c79eee6af7e6019",
+        "severidade": "alta",
+        "descricao": "I157 com saldo inicial \u2260 0 exige C155 com saldo final \u2260 0 na mesma conta."
+      },
+      {
+        "idAchado": "59c78739386543778dc53602b5a86166",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "5b26e358d43149dbbcec74a4a0b515ce",
+        "severidade": "alta",
+        "descricao": "I157/C155 devem ter natureza compat\u00EDvel com a conta I155 (01\u201303 ou 04)."
+      },
+      {
+        "idAchado": "bea089e53c53463d8aea987e51b2a329",
+        "severidade": "alta",
+        "descricao": "Com mudan\u00E7a de plano e recupera\u00E7\u00E3o, I157 deve constar no C155."
+      },
+      {
+        "idAchado": "ebfa3597deb3462499801176e9b4f414",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      }
+    ],
+    "analise": "Foram identificadas 7 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "2a176e87-8e32-40dc-a01b-06457739864c",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_CONTA_I157_INEXISTENTE_OK.txt",
+    "kb": 0.6,
+    "tentativas": 1,
+    "ms": 6108,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 4,
+    "severidades": "alta=4",
+    "achados": [
+      {
+        "idAchado": "2d96c0609a314094be638380c65accce",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "5b0f1fcb2982417e9ecf1aa3019aa9bb",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "e49860abcba04ba7b5230d94c7ab23d0",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "eaec1ca2e6a84aca8ccb1d72072f6cdf",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      }
+    ],
+    "analise": "Foram identificadas 4 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "4498fc5a-6b9e-456e-bbd4-eedbfd3203d2",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_CONTA_RESULTADO_I355_ERRO.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 7118,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 6,
+    "severidades": "alta=6",
+    "achados": [
+      {
+        "idAchado": "1b01fe9550aa446b8f07e2c00a1a3dc2",
+        "severidade": "alta",
+        "descricao": "Com I350 (DT_RES) informado, deve existir lan\u00E7amento de encerramento no I200 (IND_LCTO=E) na mesma data, para escritura\u00E7\u00F5es G ou R."
+      },
+      {
+        "idAchado": "1bd2f41355a74de29ddf6ab466cc5224",
+        "severidade": "alta",
+        "descricao": "I355.COD_CTA deve referenciar conta anal\u00EDtica de resultado (I050, COD_NAT = 04)."
+      },
+      {
+        "idAchado": "2191367e238f4a1aa4eff63b2beb2495",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "6cb1e3d673314e8791406f51fe334e2b",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "9de949f806094cffab333c51a69dd811",
+        "severidade": "alta",
+        "descricao": "A soma dos lan\u00E7amentos tipo E por data e conta deve igualar VL_CTA (I355), com IND_DC invertido, para escritura\u00E7\u00F5es G ou R."
+      },
+      {
+        "idAchado": "cae70c0765454b7b80d81673fdfe041c",
+        "severidade": "alta",
+        "descricao": "Na data de encerramento, a soma dos VL_SLD_FIN das contas de resultado (I155) deve ser igual a zero."
+      }
+    ],
+    "analise": "Foram identificadas 6 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "89631e0f-3c24-4b6e-b3c7-da830e014c72",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_CONTA_RESULTADO_I355_OK.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 7116,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 4,
+    "severidades": "alta=4",
+    "achados": [
+      {
+        "idAchado": "02e43bc06ba344e29afdfecc9daf58cb",
+        "severidade": "alta",
+        "descricao": "A soma dos lan\u00E7amentos tipo E por data e conta deve igualar VL_CTA (I355), com IND_DC invertido, para escritura\u00E7\u00F5es G ou R."
+      },
+      {
+        "idAchado": "b49b60e471e149d6b0e7f419a273b46d",
+        "severidade": "alta",
+        "descricao": "Na data de encerramento, a soma dos VL_SLD_FIN das contas de resultado (I155) deve ser igual a zero."
+      },
+      {
+        "idAchado": "b7fcd06a426a4bec9c205e3ba0b88e18",
+        "severidade": "alta",
+        "descricao": "Com I350 (DT_RES) informado, deve existir lan\u00E7amento de encerramento no I200 (IND_LCTO=E) na mesma data, para escritura\u00E7\u00F5es G ou R."
+      },
+      {
+        "idAchado": "badd4f3e6102443ea10af08a6c161148",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      }
+    ],
+    "analise": "Foram identificadas 4 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "5e76aeda-e5ec-4d5a-b76e-3ca3900bb3b5",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_CONTINUIDADE_SALDOS_PERIODICOS_ERRO.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 7141,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 6,
+    "severidades": "alta=6",
+    "achados": [
+      {
+        "idAchado": "0bc1f0916fbf4cf0845848be70883a48",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "1d601723aa1549b2ad0c9e9bd78ae80f",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "23aa88c88fa14b18973b354744a52130",
+        "severidade": "alta",
+        "descricao": "Cada m\u00EAs do intervalo 0000 deve ter I150/I155 correspondente."
+      },
+      {
+        "idAchado": "5da8f7e040aa4af28eab0d3cc9c6b27d",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "bb048a7bd0fe459ca43f8a9ad1228ad2",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "e409bcbaf7174fe5be29876bff8f8f59",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      }
+    ],
+    "analise": "Foram identificadas 6 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "b58c7b6d-69a1-4709-a297-725fad441e8f",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_CONTINUIDADE_SALDOS_PERIODICOS_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 7125,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 6,
+    "severidades": "alta=6",
+    "achados": [
+      {
+        "idAchado": "2d6dc29c71a8460986dcc065fc673785",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "3188cd9fbfdd49b38b3dee55a6ed58ae",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "371c985b587543acb6a520add9ca82fe",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "93e4fb36e44c411ebc89fc4e6b0ee545",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "aa0b3ec1af4944029be98546349fcfed",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "e4e7b7c158b34bf2851530f0d5ca37e8",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      }
+    ],
+    "analise": "Foram identificadas 6 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "a434f761-781c-4644-be6f-c1932e73254f",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_DATA_INTERVALO_DO_ARQUIVO_ERRO.txt",
+    "kb": 0.3,
+    "tentativas": 1,
+    "ms": 8137,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 4,
+    "severidades": "alta=4",
+    "achados": [
+      {
+        "idAchado": "385b25859b4848f1b1c1ea3b34d7d4d8",
+        "severidade": "alta",
+        "descricao": "Com I350 (DT_RES) informado, deve existir lan\u00E7amento de encerramento no I200 (IND_LCTO=E) na mesma data, para escritura\u00E7\u00F5es G ou R."
+      },
+      {
+        "idAchado": "75d79273bab4443489e044ff265cd491",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "d3607d1a13fc4156b3cf945588b9ccc3",
+        "severidade": "alta",
+        "descricao": "Datas devem estar entre DT_INI e DT_FIN do registro 0000."
+      },
+      {
+        "idAchado": "f963442a9bdc418ca302999c6b652b5f",
+        "severidade": "alta",
+        "descricao": "Na data de encerramento, a soma dos VL_SLD_FIN das contas de resultado (I155) deve ser igual a zero."
+      }
+    ],
+    "analise": "Foram identificadas 4 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "a1ef52d3-13d3-48f9-ad48-3c9dcd6ad46c",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_DATA_INTERVALO_DO_ARQUIVO_OK.txt",
+    "kb": 0.3,
+    "tentativas": 1,
+    "ms": 6130,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 3,
+    "severidades": "alta=3",
+    "achados": [
+      {
+        "idAchado": "789dff015fb74bee9fc52b03bdbc56fb",
+        "severidade": "alta",
+        "descricao": "Na data de encerramento, a soma dos VL_SLD_FIN das contas de resultado (I155) deve ser igual a zero."
+      },
+      {
+        "idAchado": "975c85f3b09c4866a25c5ae2b113f21d",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "ca651781987a4ef5b52cefbdd05e0767",
+        "severidade": "alta",
+        "descricao": "Com I350 (DT_RES) informado, deve existir lan\u00E7amento de encerramento no I200 (IND_LCTO=E) na mesma data, para escritura\u00E7\u00F5es G ou R."
+      }
+    ],
+    "analise": "Foram identificadas 3 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "517919d0-741a-41f7-a333-7ae7d860ae55",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_DATA_MES_I150_ERRO.txt",
+    "kb": 0.3,
+    "tentativas": 1,
+    "ms": 5123,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 4,
+    "severidades": "alta=4",
+    "achados": [
+      {
+        "idAchado": "454106ec526548c0bdb1eabf7ba687ec",
+        "severidade": "alta",
+        "descricao": "Cada m\u00EAs do intervalo 0000 deve ter I150/I155 correspondente."
+      },
+      {
+        "idAchado": "7d7e210abfe14b59ac79f414e7c4ebfb",
+        "severidade": "alta",
+        "descricao": "Datas devem estar entre DT_INI e DT_FIN do registro 0000."
+      },
+      {
+        "idAchado": "acb02ab28f664434b49198da26c03bdd",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "ad416474df0b42088577d52602a2653b",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      }
+    ],
+    "analise": "Foram identificadas 4 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "17bdc5f1-0be6-4197-8c1f-1b7a95e6012e",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_DT_RES_DUPLICIDADE_ERRO.txt",
+    "kb": 0.3,
+    "tentativas": 1,
+    "ms": 6124,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 4,
+    "severidades": "alta=4",
+    "achados": [
+      {
+        "idAchado": "04a95bf906fe4958bd4db70db9b6ca12",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "67f63c15f35b49eb9c8503b17ade1a2e",
+        "severidade": "alta",
+        "descricao": "Com I350 (DT_RES) informado, deve existir lan\u00E7amento de encerramento no I200 (IND_LCTO=E) na mesma data, para escritura\u00E7\u00F5es G ou R."
+      },
+      {
+        "idAchado": "a0a35106aa6649f39e51f8e5e2d71adc",
+        "severidade": "alta",
+        "descricao": "A data de apura\u00E7\u00E3o DT_RES (campo 02 do I350) deve ser \u00FAnica no arquivo."
+      },
+      {
+        "idAchado": "af4fa63b45214fd986f546cbf2b6cb22",
+        "severidade": "alta",
+        "descricao": "Na data de encerramento, a soma dos VL_SLD_FIN das contas de resultado (I155) deve ser igual a zero."
+      }
+    ],
+    "analise": "Foram identificadas 4 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "db28d281-85db-43a0-b1f0-112f4b32c8ae",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_DT_RES_DUPLICIDADE_OK.txt",
+    "kb": 0.3,
+    "tentativas": 1,
+    "ms": 5193,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 3,
+    "severidades": "alta=3",
+    "achados": [
+      {
+        "idAchado": "3b4eec5d501a4f65bb66507ab521d7f2",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "43d3ced8820549229f1b396807cce0be",
+        "severidade": "alta",
+        "descricao": "Com I350 (DT_RES) informado, deve existir lan\u00E7amento de encerramento no I200 (IND_LCTO=E) na mesma data, para escritura\u00E7\u00F5es G ou R."
+      },
+      {
+        "idAchado": "d011532272544e7fb7f0849d357c553b",
+        "severidade": "alta",
+        "descricao": "Na data de encerramento, a soma dos VL_SLD_FIN das contas de resultado (I155) deve ser igual a zero."
+      }
+    ],
+    "analise": "Foram identificadas 3 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "f007d7b0-0010-482a-b7a7-21185db04d84",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_DUPLICIDADE_CONTA_SALDO_PERIODICO_ERRO.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 6116,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 6,
+    "severidades": "alta=6",
+    "achados": [
+      {
+        "idAchado": "101c37286a444023aba39776835f388a",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "2de8c970103b46ce82641e5fdcbc904f",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "830eb53051ca42d38b3d3ed658790940",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "945fb0fad6474e31b16dca0a48d071df",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "f5d97255095b4486bd8d4f950da02786",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo (I150), COD_CTA \u002B COD_CCUS devem ser \u00FAnicos no I155."
+      },
+      {
+        "idAchado": "fdc9d58feed842a0bb3cf55f249f43e3",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      }
+    ],
+    "analise": "Foram identificadas 6 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "6b62db8f-0121-4313-ad18-faed228f6ee6",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_DUPLICIDADE_CONTA_SALDO_PERIODICO_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 7126,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 5,
+    "severidades": "alta=5",
+    "achados": [
+      {
+        "idAchado": "e30c0cfd8a204bf48efb6fc9c8c95ab1",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "e7f37c9b4b904b3ba24b9949439e8f47",
+        "severidade": "alta",
+        "descricao": "2 contas com superior inexistente no plano."
+      },
+      {
+        "idAchado": "f08c4342c91c46f08e0deb1327d8e1f8",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "fbf60068bc9847a8bd4e36b511f157c5",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "fc834db5cde0453bbf47d0dd7126b22b",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      }
+    ],
+    "analise": "Foram identificadas 5 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "7870a151-af75-4812-946b-ce2f4797d920",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_DUPLICIDADE_PERIODO_SALDO_PERIODICO_ERRO.txt",
+    "kb": 0.3,
+    "tentativas": 1,
+    "ms": 5123,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 3,
+    "severidades": "alta=3",
+    "achados": [
+      {
+        "idAchado": "4efd675d776642d09d4a93457f8b6b63",
+        "severidade": "alta",
+        "descricao": "Chave DT_INI \u002B DT_FIN do I150 deve ser \u00FAnica."
+      },
+      {
+        "idAchado": "f8fdc3c12a9249a4a48ace78fe428463",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "fd96eb59d5d846eca8574de510f6d716",
+        "severidade": "alta",
+        "descricao": "Cada m\u00EAs do intervalo 0000 deve ter I150/I155 correspondente."
+      }
+    ],
+    "analise": "Foram identificadas 3 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "424cb385-15aa-4c4b-8978-bc64d4a070d9",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_ENCERRAMENTO_EXERCICIO_ERRO.txt",
+    "kb": 0.3,
+    "tentativas": 1,
+    "ms": 5129,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 3,
+    "severidades": "alta=3",
+    "achados": [
+      {
+        "idAchado": "74f8e7b928174c82b5b3b893ba66c732",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "98c55e3d4098495bbddd41a217038fce",
+        "severidade": "alta",
+        "descricao": "Com DT_EX_SOCIAL no per\u00EDodo do arquivo (G/R/B), deve existir I350 com DT_RES = DT_EX_SOCIAL."
+      },
+      {
+        "idAchado": "aa51577ee7de4dc7a0820a5760b1325a",
+        "severidade": "alta",
+        "descricao": "Data em formato inv\u00E1lido no arquivo."
+      }
+    ],
+    "analise": "Foram identificadas 3 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "410c4c9f-e12e-438f-962a-a9d350d2fb51",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_ENCERRAMENTO_EXERCICIO_OK.txt",
+    "kb": 0.3,
+    "tentativas": 1,
+    "ms": 6138,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 4,
+    "severidades": "alta=4",
+    "achados": [
+      {
+        "idAchado": "1c3797092dc440e9982f22b3c61985b0",
+        "severidade": "alta",
+        "descricao": "Na data de encerramento, a soma dos VL_SLD_FIN das contas de resultado (I155) deve ser igual a zero."
+      },
+      {
+        "idAchado": "3589b750da1142ee916dba62b3389d8d",
+        "severidade": "alta",
+        "descricao": "Com I350 (DT_RES) informado, deve existir lan\u00E7amento de encerramento no I200 (IND_LCTO=E) na mesma data, para escritura\u00E7\u00F5es G ou R."
+      },
+      {
+        "idAchado": "74bd32403d924b00873be62cc5a03787",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "da55632b211c423280eb10619dda47dc",
+        "severidade": "alta",
+        "descricao": "Data em formato inv\u00E1lido no arquivo."
+      }
+    ],
+    "analise": "Foram identificadas 4 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "7cdfe84d-ae97-450d-8875-2c24e6d3fa5e",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_EXISTE_I155_COM_I157_NO_C155_ERRO.txt",
+    "kb": 0.6,
+    "tentativas": 1,
+    "ms": 7297,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 7,
+    "severidades": "alta=7",
+    "achados": [
+      {
+        "idAchado": "7ef4b63a951542d392dbacd6b97f4c28",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "886ab9436a164ec4b871b6007e046767",
+        "severidade": "alta",
+        "descricao": "I157 com saldo inicial \u2260 0 exige C155 com saldo final \u2260 0 na mesma conta."
+      },
+      {
+        "idAchado": "a89905ef519e44f9bf6e7c5358f09967",
+        "severidade": "alta",
+        "descricao": "Com recupera\u00E7\u00E3o e sem mudan\u00E7a de plano, I155 deve existir no C155."
+      },
+      {
+        "idAchado": "ad89c51197214588a4ee4c967fdd4d38",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "c858291d416240b3a1c76263e05c7527",
+        "severidade": "alta",
+        "descricao": "VL_SLD_INI (I155) deve igualar a soma dos VL_SLD_INI (I157)."
+      },
+      {
+        "idAchado": "ce1662c091e144449736a2a47009d4fd",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "e76447b4d64548f1be25cc8d83424e47",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      }
+    ],
+    "analise": "Foram identificadas 7 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "35d0cff9-879a-4ee4-96eb-b737cc47a48b",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870",
+      "Refer\u00EAncia no manual: Documento (parte 4)"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_EXISTE_I155_COM_I157_NO_C155_OK.txt",
+    "kb": 0.7,
+    "tentativas": 1,
+    "ms": 6120,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 5,
+    "severidades": "alta=5",
+    "achados": [
+      {
+        "idAchado": "32b030574f984c23a51bad41f4d3dd90",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "416bc7e77dcc4892ad704ca43eb1dd19",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "6b269fdd8e3843ba90a0836cef68858d",
+        "severidade": "alta",
+        "descricao": "Com recupera\u00E7\u00E3o e sem mudan\u00E7a de plano, I155 deve existir no C155."
+      },
+      {
+        "idAchado": "8e4ba6d781ff479d8cdae7f0a361ddb7",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "b46dfd539c174b25ac699fc123a28329",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      }
+    ],
+    "analise": "Foram identificadas 5 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "f6eddb44-8b88-4337-b522-fb539810dd7f",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870",
+      "Refer\u00EAncia no manual: Documento (parte 4)"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_EXISTE_I157_PERIODO_POSTERIOR_ERRO.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 8256,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 10,
+    "severidades": "alta=10",
+    "achados": [
+      {
+        "idAchado": "03b1d1e4c74c4bba81719376cf9002da",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "127b127a8e8048f797b429fd362cf7de",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "17d4c06eeafd44f7b3f765fc2ed06601",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "4d61752d9e2542fbadf5e1796434eb2b",
+        "severidade": "alta",
+        "descricao": "Com I157 informado, o primeiro I150 deve ter DT_INI igual \u00E0 DT_INI do registro 0000."
+      },
+      {
+        "idAchado": "4ecb4c3bf1864d768ea6e8c550775d27",
+        "severidade": "alta",
+        "descricao": "Com I157, o m\u00EAs de DT_INI (I150) deve coincidir com DT_INI (0000)."
+      },
+      {
+        "idAchado": "9ace109477fd4800950beea791245bb7",
+        "severidade": "alta",
+        "descricao": "I157/C155 devem ter natureza compat\u00EDvel com a conta I155 (01\u201303 ou 04)."
+      },
+      {
+        "idAchado": "a02603f2ad9b46f787db01e062a4bc86",
+        "severidade": "alta",
+        "descricao": "I157 com saldo inicial \u2260 0 exige C155 com saldo final \u2260 0 na mesma conta."
+      },
+      {
+        "idAchado": "d21c06c21fca4552830979bc3c43be3b",
+        "severidade": "alta",
+        "descricao": "Cada m\u00EAs do intervalo 0000 deve ter I150/I155 correspondente."
+      },
+      {
+        "idAchado": "d40c2b736ede4f6aa02c7561ad656766",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "eefdfae7cd6344acb983967f881be143",
+        "severidade": "alta",
+        "descricao": "Datas devem estar entre DT_INI e DT_FIN do registro 0000."
+      }
+    ],
+    "analise": "Foram identificadas 10 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "7e0bbf57-1bfd-412d-87be-10b7ae258ce1",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_HISTORICO_OBRIGATORIO_ERRO.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 8142,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 9,
+    "severidades": "alta=8, media=1",
+    "achados": [
+      {
+        "idAchado": "1f78a5041d4f48f7b57712866889bfce",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "216ea6fb2e2745f89dddecbad01f189c",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "2341aadfa17c4243b71bd45c8e028c5f",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "37b8893c9068406bb7fe803a05253b60",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "49ac187e73ad4889842b8d87bedc0eb3",
+        "severidade": "alta",
+        "descricao": "Cada partida I250 deve ter HIST (campo 08) ou COD_HIST_PAD (campo 07) preenchido."
+      },
+      {
+        "idAchado": "7b1d3cbc1ab14b05a9b79389101053dc",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "8b8f5ed8304b4d6c90dfedcd50abb6c5",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "989e629787404eda8e92854582bc7cb8",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "dcdf02cf28e14bb1a645862617af8baa",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      }
+    ],
+    "analise": "Foram identificadas 9 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "8c209060-a667-4f6c-b43d-9d4b326aa878",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_HISTORICO_OBRIGATORIO_OK.txt",
+    "kb": 0.6,
+    "tentativas": 1,
+    "ms": 8152,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 8,
+    "severidades": "alta=7, media=1",
+    "achados": [
+      {
+        "idAchado": "0e4be8971a7e42e89cafe3cfd09e0ba5",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "289b693ea86e423fa5f3f542b9ee117b",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "3d767bb71a1441a1b04e5e27c96f191f",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "81e68e30fec44189b0baa9c62a85f818",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "bf96b477ce494349a040897c437bd88b",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "e3542833022a4669ab1497211bde1199",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "ef00f494497144b495d5cbb693f3e66c",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "fd8156a054a94f8faead4df2d566eab9",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      }
+    ],
+    "analise": "Foram identificadas 8 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "f25ad2c2-77f3-4746-871d-6d5bfcc8f151",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_LCTO_4_FORMULA_ERRO.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 6151,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 6,
+    "severidades": "alta=5, media=1",
+    "achados": [
+      {
+        "idAchado": "1edb278b028742fb9daeb95d25eaf190",
+        "severidade": "alta",
+        "descricao": "Cada partida I250 deve ter HIST (campo 08) ou COD_HIST_PAD (campo 07) preenchido."
+      },
+      {
+        "idAchado": "2de86778444e40068f3a01f05b553c4f",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "39429c2a17524145981e8c620151a1f0",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "6cfad1a636554deebfd3e9a87b6f514e",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "ded852f0b9214aa4a3be499140e80547",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "ea4eaab9dab44190b1dbceae990872bc",
+        "severidade": "alta",
+        "descricao": "Cada m\u00EAs do intervalo 0000 deve ter I150/I155 correspondente."
+      }
+    ],
+    "analise": "Foram identificadas 6 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "c42c74c6-252e-4194-a844-94a5278b95da",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_LCTO_4_FORMULA_OK.txt",
+    "kb": 0.6,
+    "tentativas": 1,
+    "ms": 7164,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 5,
+    "severidades": "alta=5",
+    "achados": [
+      {
+        "idAchado": "1059ef2c38ab4980bb3d2704ff6fd2f0",
+        "severidade": "alta",
+        "descricao": "2 contas com superior inexistente no plano."
+      },
+      {
+        "idAchado": "17be3fa352bb42ef94a04685cb15ca0e",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "206d1fbee29c41dfb021ec1e343830d7",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "4d07874d9abc4d0dad4ad51a920ab483",
+        "severidade": "alta",
+        "descricao": "Cada m\u00EAs do intervalo 0000 deve ter I150/I155 correspondente."
+      },
+      {
+        "idAchado": "6827f55d86fc41f4a48f0a028abd592b",
+        "severidade": "alta",
+        "descricao": "Cada partida I250 deve ter HIST (campo 08) ou COD_HIST_PAD (campo 07) preenchido."
+      }
+    ],
+    "analise": "Foram identificadas 5 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "0137a2f0-a80d-470d-81ac-0747772b5775",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_NATUREZA_CONTA_C155_ERRO.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 7180,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 6,
+    "severidades": "alta=6",
+    "achados": [
+      {
+        "idAchado": "2ec76cc37baa49da95e4b60265459f52",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "45901c246cc9473096aca30b53c31066",
+        "severidade": "alta",
+        "descricao": "I050.COD_NAT deve ser coerente com C050.COD_NAT (01\u201303 ou 04) no C155."
+      },
+      {
+        "idAchado": "47e8823cb1124fd7bb056a2f719e17be",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "769205c2d8dd40dcbd752336a12371eb",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "c29e0ec48c6b4466899a7f482afbdb2a",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "c4c64dd51d2c462785aebaf3225f834e",
+        "severidade": "alta",
+        "descricao": "C050.COD_NAT deve coincidir com I050.COD_NAT para a mesma conta no C155/I155."
+      }
+    ],
+    "analise": "Foram identificadas 6 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "f9992379-9087-49ba-b21d-03e3f5f514ff",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_NATUREZA_CONTA_C155_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 5145,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 4,
+    "severidades": "alta=4",
+    "achados": [
+      {
+        "idAchado": "1323a6f1df37457dab0becf0944ca29a",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "35c80e6372cb4e16b62d46730f5fc899",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "66f6c4e9a7ac43e9b590a5939648bd8f",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "8ce3fb706a924fb5a58f8869231a665b",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      }
+    ],
+    "analise": "Foram identificadas 4 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "889b356f-e7c0-46e4-a5cc-c2f2215abeda",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_NATUREZA_CONTA_I155_ERRO.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 7141,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 6,
+    "severidades": "alta=6",
+    "achados": [
+      {
+        "idAchado": "532693acd33640878901772a9ff8755c",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "8a031572052f45eea13caba408a91d2e",
+        "severidade": "alta",
+        "descricao": "I050.COD_NAT deve ser coerente com C050.COD_NAT (01\u201303 ou 04) no C155."
+      },
+      {
+        "idAchado": "c8f4cdd4fbea4f1cb8a2614c8b7a2a85",
+        "severidade": "alta",
+        "descricao": "C050.COD_NAT deve coincidir com I050.COD_NAT para a mesma conta no C155/I155."
+      },
+      {
+        "idAchado": "d3fb798d99054210ae3d883319b69853",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "dd28756baadf4ba1b271516d6c8da1f6",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "e8a75bcf75204b49bb372cba3d1e45a1",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      }
+    ],
+    "analise": "Foram identificadas 6 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "244ac7a6-c05d-4228-8670-7f88d656674f",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_NATUREZA_CONTA_I155_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 5124,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 4,
+    "severidades": "alta=4",
+    "achados": [
+      {
+        "idAchado": "2598ac0690514c55b7875525ec84505d",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "40ceee5da6304b68bee600739e30fee3",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "b4bda1a76ac64c758ec81f9034974a72",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "c16f0623c85540a9a5bd14f405588984",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      }
+    ],
+    "analise": "Foram identificadas 4 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "41c3f7d4-3fa7-4d6a-8c6e-8a01dbfcb872",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_OBRIG_NAO_MF_I200_ERRO.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 7161,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 6,
+    "severidades": "alta=5, media=1",
+    "achados": [
+      {
+        "idAchado": "5c372dcd7a7f4f6eaa8de79466217954",
+        "severidade": "alta",
+        "descricao": "O valor do lan\u00E7amento VL_LCTO (campo 04 do registro I200) deve ser diferente de zero."
+      },
+      {
+        "idAchado": "14e4fa13224d47a6a4a0c3d1fb1640bf",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "1da7ac7ccc9a4789b66988fc09329170",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "368eee67c9a7498894553cb682e73534",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "46553e4a85594736b26f6bddd61eecf0",
+        "severidade": "alta",
+        "descricao": "Cada m\u00EAs do intervalo 0000 deve ter I150/I155 correspondente."
+      },
+      {
+        "idAchado": "73c8bbbb63f24d6889e70d19bb4280a0",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      }
+    ],
+    "analise": "Foram identificadas 6 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "c78d291e-ced9-4c6c-b461-036fa56d44fb",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_OBRIG_NAO_MF_I200_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 7139,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 8,
+    "severidades": "alta=7, media=1",
+    "achados": [
+      {
+        "idAchado": "1d95f8db3e0141ffa5d78ccd42df9631",
+        "severidade": "alta",
+        "descricao": "Lan\u00E7amento cont\u00E1bil (I200) com d\u00E9bitos e cr\u00E9ditos diferentes."
+      },
+      {
+        "idAchado": "1e9686e5a3084969b16c4ad694b2a5cc",
+        "severidade": "alta",
+        "descricao": "Cada m\u00EAs do intervalo 0000 deve ter I150/I155 correspondente."
+      },
+      {
+        "idAchado": "2432fc3e273043009db6be2bbdd957e6",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "2b1b53b40e8349a08a9fbbadb1b9ac29",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "38cf19de63b74addab1084bf5146923f",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "3fa18144dd8c48d285a09339f6a2e0b1",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "cb2542eefbc64ffc9d2696dbc690930d",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos das partidas (I250) deve ser igual ao valor do lan\u00E7amento (VL_LCTO) no registro I200."
+      },
+      {
+        "idAchado": "f9b34dc784e24ff4969ab7f3ac654272",
+        "severidade": "alta",
+        "descricao": "Cada partida I250 deve ter HIST (campo 08) ou COD_HIST_PAD (campo 07) preenchido."
+      }
+    ],
+    "analise": "Foram identificadas 8 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "612fe9af-2784-4e9c-851c-a38a4d56bf6f",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870",
+      "Refer\u00EAncia no manual: Documento (parte 3)"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_REGISTRO_DUPLICADO_ERRO.txt",
+    "kb": 0.6,
+    "tentativas": 1,
+    "ms": 7173,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 7,
+    "severidades": "alta=6, media=1",
+    "achados": [
+      {
+        "idAchado": "2520d83938ef4265a158fe9f5f323d23",
+        "severidade": "alta",
+        "descricao": "Cada partida I250 deve ter HIST (campo 08) ou COD_HIST_PAD (campo 07) preenchido."
+      },
+      {
+        "idAchado": "3413086f257d4a58b2352287848126ce",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "833a51108e6d4cdeb5fc7a50bac32a8f",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "93f42bcaf12b46189a76f934619cf28e",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "adc6ce717c1d4e478615127c8dce0a4c",
+        "severidade": "alta",
+        "descricao": "O n\u00FAmero do lan\u00E7amento NUM_LCTO (campo 02 do I200) deve ser \u00FAnico no arquivo."
+      },
+      {
+        "idAchado": "bc2c5456cee241318569ec432cac75f1",
+        "severidade": "alta",
+        "descricao": "Cada m\u00EAs do intervalo 0000 deve ter I150/I155 correspondente."
+      },
+      {
+        "idAchado": "da5aff9644f144929cda4287b1eb3581",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      }
+    ],
+    "analise": "Foram identificadas 7 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "afad5cfa-8a05-43d6-9009-b1e1877dc781",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_REGISTRO_OBRIGATORIO_I350_ERRO.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 10160,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 9,
+    "severidades": "alta=8, media=1",
+    "achados": [
+      {
+        "idAchado": "ba193994d136400cb2d5af3b01e16778",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "1815dbd144164bc392f778c8aa01c0c4",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "5d8f9d80e8774b43b6ad1e75cc95af81",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "902987a6345247539056bff174587851",
+        "severidade": "alta",
+        "descricao": "Lan\u00E7amento cont\u00E1bil (I200) com d\u00E9bitos e cr\u00E9ditos diferentes."
+      },
+      {
+        "idAchado": "9ec031e6947d4318b611a275531dbae6",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "adf4d63f9b594f27a93b8a977be6d503",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "b83a0161d3ac4a75897e42981e9edca8",
+        "severidade": "alta",
+        "descricao": "Com I350 (DT_RES) informado, deve existir lan\u00E7amento de encerramento no I200 (IND_LCTO=E) na mesma data, para escritura\u00E7\u00F5es G ou R."
+      },
+      {
+        "idAchado": "d5e7ac9fc0624ccaa7150ece06ba7183",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos das partidas (I250) deve ser igual ao valor do lan\u00E7amento (VL_LCTO) no registro I200."
+      },
+      {
+        "idAchado": "f47c6d700e4246a58c9b3c9235918632",
+        "severidade": "alta",
+        "descricao": "Cada partida I250 deve ter HIST (campo 08) ou COD_HIST_PAD (campo 07) preenchido."
+      }
+    ],
+    "analise": "Foram identificadas 9 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "9b58c2c5-5535-4e31-9cdc-fea8270922bf",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870",
+      "Refer\u00EAncia no manual: Documento (parte 3)"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_REGISTRO_OBRIGATORIO_I350_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 7188,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 7,
+    "severidades": "alta=7",
+    "achados": [
+      {
+        "idAchado": "3115843b297f47ca9a282bbdacc6e29d",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "31e4f76e87514ef7b40c6437e596a1f0",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "4d3e62b7557b462ea314e719afdc70ae",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "580010da1db84a76b246d6534ef1214c",
+        "severidade": "alta",
+        "descricao": "Lan\u00E7amento cont\u00E1bil (I200) com d\u00E9bitos e cr\u00E9ditos diferentes."
+      },
+      {
+        "idAchado": "59452a140dcc4047957a72a44115f002",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos das partidas (I250) deve ser igual ao valor do lan\u00E7amento (VL_LCTO) no registro I200."
+      },
+      {
+        "idAchado": "626459e8f540456884c6d88b8e086453",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "73a5d5c424bf4ceea9914817dd81d24a",
+        "severidade": "alta",
+        "descricao": "Cada partida I250 deve ter HIST (campo 08) ou COD_HIST_PAD (campo 07) preenchido."
+      }
+    ],
+    "analise": "Foram identificadas 7 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "625da10f-308d-4a80-b75a-c42c45e08c67",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDA_MES_I157_ERRO.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 9157,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 10,
+    "severidades": "alta=10",
+    "achados": [
+      {
+        "idAchado": "28d25652340a4c6ba080024d08f8f9dd",
+        "severidade": "alta",
+        "descricao": "Com I157, o m\u00EAs de DT_INI (I150) deve coincidir com DT_INI (0000)."
+      },
+      {
+        "idAchado": "5af68b6d40034171b1fc1babc8c8c406",
+        "severidade": "alta",
+        "descricao": "I157/C155 devem ter natureza compat\u00EDvel com a conta I155 (01\u201303 ou 04)."
+      },
+      {
+        "idAchado": "6f43c33dfa4245da838e277749fc04ef",
+        "severidade": "alta",
+        "descricao": "Cada m\u00EAs do intervalo 0000 deve ter I150/I155 correspondente."
+      },
+      {
+        "idAchado": "770628d6b7504849a7f87d810e6b45bd",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "8ff6cd8d67bf4f679c7264691ae87841",
+        "severidade": "alta",
+        "descricao": "I157 com saldo inicial \u2260 0 exige C155 com saldo final \u2260 0 na mesma conta."
+      },
+      {
+        "idAchado": "a3687fdbfe9449e2aa6da35f9abc6f9d",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "ac0045147c23411dbe1fb10a16cae6c1",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "c28fa3d46a6d4070a04f56396b70b7aa",
+        "severidade": "alta",
+        "descricao": "Com I157 informado, o primeiro I150 deve ter DT_INI igual \u00E0 DT_INI do registro 0000."
+      },
+      {
+        "idAchado": "d928665326514203abc26decbcafc482",
+        "severidade": "alta",
+        "descricao": "Datas devem estar entre DT_INI e DT_FIN do registro 0000."
+      },
+      {
+        "idAchado": "fd1ad63d3c764bdc8d17261992a3e680",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      }
+    ],
+    "analise": "Foram identificadas 10 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "61e341e5-63fb-4199-b99c-3b90ca94bfad",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDA_MES_I157_OK.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 7139,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 6,
+    "severidades": "alta=6",
+    "achados": [
+      {
+        "idAchado": "01d7c45b836843e3b216f19a53bfe4bc",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "44d035e6c1b542319f5884ce9c8d4370",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "534bed473b4349baae114ef1f4935f0c",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "6329e510e37b41ab8d7d32ad4bd70c98",
+        "severidade": "alta",
+        "descricao": "I157 com saldo inicial \u2260 0 exige C155 com saldo final \u2260 0 na mesma conta."
+      },
+      {
+        "idAchado": "a2817d2ee57e4d188155f14abf6ec711",
+        "severidade": "alta",
+        "descricao": "I157/C155 devem ter natureza compat\u00EDvel com a conta I155 (01\u201303 ou 04)."
+      },
+      {
+        "idAchado": "a6e4065e164a4fe3a10d58de4b095143",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      }
+    ],
+    "analise": "Foram identificadas 6 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "f62dea49-ea3a-4f80-8c60-c5ed497a9a4d",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDA_SLD_INI_SOMA_SLD_INI_I157_ERRO.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 8153,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 7,
+    "severidades": "alta=7",
+    "achados": [
+      {
+        "idAchado": "02ea54420b5f49e0ae2b8e47d148283a",
+        "severidade": "alta",
+        "descricao": "VL_SLD_INI (I155) deve igualar a soma dos VL_SLD_INI (I157)."
+      },
+      {
+        "idAchado": "7cdd2df7db4b4b56a4cd2c596d53fe1a",
+        "severidade": "alta",
+        "descricao": "I157 com saldo inicial \u2260 0 exige C155 com saldo final \u2260 0 na mesma conta."
+      },
+      {
+        "idAchado": "82ec264c0e3a4f06bb89734a648d7d66",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "981e6849e94841a18d340c869f81a075",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "9b8e072b092b404b8182ca8339c113d6",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "b2c8c6bad0e441c7a1a76743178f13cf",
+        "severidade": "alta",
+        "descricao": "I157/C155 devem ter natureza compat\u00EDvel com a conta I155 (01\u201303 ou 04)."
+      },
+      {
+        "idAchado": "cb4aa526c7a5438ca7b173af69d8f347",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      }
+    ],
+    "analise": "Foram identificadas 7 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "2ddc28e2-d8e8-4343-b6a0-e020709912ec",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDA_SLD_INI_SOMA_SLD_INI_I157_OK.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 6167,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 6,
+    "severidades": "alta=6",
+    "achados": [
+      {
+        "idAchado": "519d6b9b4da44229bcd69440711510ea",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "b9edbf546c084a1988449b4cb036f2d3",
+        "severidade": "alta",
+        "descricao": "I157 com saldo inicial \u2260 0 exige C155 com saldo final \u2260 0 na mesma conta."
+      },
+      {
+        "idAchado": "c48ae52bc0b04978bb68e764197efe8c",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "c8d3addcea724f6fad75f28bc31773b2",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "d092e52f6b704f1db06232bb8f4036b2",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "fd9e19aeb6cc4d999239671db763aed6",
+        "severidade": "alta",
+        "descricao": "I157/C155 devem ter natureza compat\u00EDvel com a conta I155 (01\u201303 ou 04)."
+      }
+    ],
+    "analise": "Foram identificadas 6 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "7a729561-8e26-4d4e-b356-5d033e100404",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_CONTA_RESULTADO_ERRO.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 8153,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 7,
+    "severidades": "alta=7",
+    "achados": [
+      {
+        "idAchado": "4028640f53664ff39c16b8277bf63791",
+        "severidade": "alta",
+        "descricao": "Com I350 (DT_RES) informado, deve existir lan\u00E7amento de encerramento no I200 (IND_LCTO=E) na mesma data, para escritura\u00E7\u00F5es G ou R."
+      },
+      {
+        "idAchado": "4b424f3e9f184ffca840de84adb8fc49",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "5db90aaeb15e4594b81d4f30c364a7d0",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "6bfa202c252c4e4db80b06a07623a2d3",
+        "severidade": "alta",
+        "descricao": "Na data de encerramento, a soma dos VL_SLD_FIN das contas de resultado (I155) deve ser igual a zero."
+      },
+      {
+        "idAchado": "79118e06e6144429a31a8a757e98c3f1",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "b29180409fba4e63a8706310694f1855",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_CRED (campo 07) do I155."
+      },
+      {
+        "idAchado": "ce31bdc711f04df0b60d7c66a6a7e9f5",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      }
+    ],
+    "analise": "Foram identificadas 7 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "ef354a8d-e212-4b5c-a272-b18fde98c2a1",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_CONTA_RESULTADO_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 6122,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 5,
+    "severidades": "alta=5",
+    "achados": [
+      {
+        "idAchado": "462cdec97fe642a697bfa77a240079d6",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_CRED (campo 07) do I155."
+      },
+      {
+        "idAchado": "67553c2ebcbf4c0785bbfb78efe6b12b",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "68d07e271f9648e088e8c7f682f1836e",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "c5033eebc480455f83e20d983a15a9be",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "e38c8badae734edd9441a7bc9ec1e8e2",
+        "severidade": "alta",
+        "descricao": "Com I350 (DT_RES) informado, deve existir lan\u00E7amento de encerramento no I200 (IND_LCTO=E) na mesma data, para escritura\u00E7\u00F5es G ou R."
+      }
+    ],
+    "analise": "Foram identificadas 5 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "8074a100-7335-4d69-8a01-c0a9a22762e5",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_DEB_DIF_CRED_ERRO.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 8360,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 8,
+    "severidades": "alta=8",
+    "achados": [
+      {
+        "idAchado": "3d891cdda9194237925d614a61fcfdf6",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "4e23a47fa8de468b8fa884666771d135",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "6713e64b722144268fc7937db4132715",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "6fa5c837694c4064877dfd1f74bc3f9e",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "7b111a2c536a4cb9af9adcc7262487b2",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "8c59a195566a43ebb500fa283338661f",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "b98c10631f0444a38108e72f3e31ab96",
+        "severidade": "alta",
+        "descricao": "Contador de bloco ou de arquivo n\u00E3o confere."
+      },
+      {
+        "idAchado": "bfb45a17e99745909ab208e0ecf51d6b",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_CRED (campo 07) do I155."
+      }
+    ],
+    "analise": "Foram identificadas 8 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "5068f9cb-4289-473b-9a7d-56ff090837df",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_DEB_DIF_CRED_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 7147,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 7,
+    "severidades": "alta=7",
+    "achados": [
+      {
+        "idAchado": "15ccd99ffa99476ab5ba6a33f4d0003d",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "1b7434950c264870b1cc31b8200aebe3",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "256dda831f454da6a08827d8cf9b3881",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "786beaebb6334e07bbf13e9b4dda62a2",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_CRED (campo 07) do I155."
+      },
+      {
+        "idAchado": "b7323a1722cb438e9808754272dd1b33",
+        "severidade": "alta",
+        "descricao": "Contador de bloco ou de arquivo n\u00E3o confere."
+      },
+      {
+        "idAchado": "d40684c7e1eb4e6294d17bbf6b9b38c3",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "e9060bd48a014e32b0728f19eb9b72fc",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      }
+    ],
+    "analise": "Foram identificadas 7 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "37ae6fac-ecf6-4912-8e19-039c936e93dd",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_SALDO_CONTA_ERRO.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 11194,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 10,
+    "severidades": "alta=10",
+    "achados": [
+      {
+        "idAchado": "d7d49af77475443a8913a147a100a0b7",
+        "severidade": "alta",
+        "descricao": "Lan\u00E7amento cont\u00E1bil (I200) com d\u00E9bitos e cr\u00E9ditos diferentes."
+      },
+      {
+        "idAchado": "113d6e3247eb4240828b859657ed293d",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "1e042bd38d794ce1bc1722264bf250b3",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "49a6181c4fad461eaa9d690640cb2bd8",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos das partidas (I250) deve ser igual ao valor do lan\u00E7amento (VL_LCTO) no registro I200."
+      },
+      {
+        "idAchado": "6638ac3095144a9e87d730db5b84d257",
+        "severidade": "alta",
+        "descricao": "Cada partida I250 deve ter HIST (campo 08) ou COD_HIST_PAD (campo 07) preenchido."
+      },
+      {
+        "idAchado": "701d65d72e7a4698b3eaae48d64de736",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "81528cf4d97a409792c90df0d63f0dc9",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos das partidas (I250) deve ser igual ao valor do lan\u00E7amento (VL_LCTO) no registro I200."
+      },
+      {
+        "idAchado": "8ef1160e3f804869a5cf02b176bf7a26",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "c86e2044ccb04edd9d464ee08f48143d",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "ffb53ab8a0cd46579513e51e3e34e186",
+        "severidade": "alta",
+        "descricao": "A soma dos lan\u00E7amentos tipo E por data e conta deve igualar VL_CTA (I355), com IND_DC invertido, para escritura\u00E7\u00F5es G ou R."
+      }
+    ],
+    "analise": "Foram identificadas 10 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "6e5a7314-4405-422d-b624-b2bc23b4479e",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_SALDO_CONTA_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 7169,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 7,
+    "severidades": "alta=7",
+    "achados": [
+      {
+        "idAchado": "0a9544eb8b3d4e158f21ae5f5597e4f0",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos das partidas (I250) deve ser igual ao valor do lan\u00E7amento (VL_LCTO) no registro I200."
+      },
+      {
+        "idAchado": "4361dd0123f94b7bae30dd833ad0552d",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "56139e295b8f46d18b4fd0a092d36d38",
+        "severidade": "alta",
+        "descricao": "Lan\u00E7amento cont\u00E1bil (I200) com d\u00E9bitos e cr\u00E9ditos diferentes."
+      },
+      {
+        "idAchado": "67a635e49010489aa95053787bde0c31",
+        "severidade": "alta",
+        "descricao": "Cada partida I250 deve ter HIST (campo 08) ou COD_HIST_PAD (campo 07) preenchido."
+      },
+      {
+        "idAchado": "81af344ba9704bebb4e934e11df70ed9",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "84fc8165cda840f79370ec3fd18c15be",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "9f885d5fc3ca4b868aff754029b2f724",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      }
+    ],
+    "analise": "Foram identificadas 7 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "a14e5c72-c13a-416d-b858-b7ff04d5eced",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_SALDO_FINAL_ERRO.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 8170,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 9,
+    "severidades": "alta=9",
+    "achados": [
+      {
+        "idAchado": "4a698d8ab19e4b39983a8f76381f1e63",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "52549b6021b543d7b0f3ab33992854c0",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "5fb308b5f87242b5bfeec1f1b7a3e1d4",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "6d6004703fef4d008958540e27b0a055",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "b27b78af9746462792de178db160e1ba",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "b862c8600f4f4e3b876cdc3dd4ca7428",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "b99e8fccde094a63b37748db0bf9dbd3",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "e109997fabb64ab9a3f4c4d9064ff0d7",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_CRED (campo 07) do I155."
+      },
+      {
+        "idAchado": "ecf2f2650e934f1da8cbde061b173036",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      }
+    ],
+    "analise": "Foram identificadas 9 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "270ae48c-eafc-40c2-9120-3bd2c165a6b0",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_SALDO_FINAL_OK.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 7149,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 8,
+    "severidades": "alta=8",
+    "achados": [
+      {
+        "idAchado": "0662ab637c0c468ab16f98a1eb884b9d",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "080bafd87d8e495d8fba6284a57a38fe",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "0ca6340b7ae74456b433fc917fb1176c",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_CRED (campo 07) do I155."
+      },
+      {
+        "idAchado": "7f046033ec3c46d19fd817bdbc3d1172",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "858c3c7583bd405ea93740218e9d7d33",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "99ba449277c845c983183ef7a6c2d734",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "cdd63e715cf14274955c423019a4bb16",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "f7803956f858406f9c2f9b1056d029c7",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      }
+    ],
+    "analise": "Foram identificadas 8 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "e61a25b5-536d-47d2-a6b1-92362a4005cc",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_SALDO_INI_DIF_FIN_ERRO.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 7142,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 7,
+    "severidades": "alta=7",
+    "achados": [
+      {
+        "idAchado": "440dbe16af43499cada830fea049d9b2",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "4db93670dfa6439fb35dd686b4f426c6",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "59124b76e9af47b9b15bd3690f2ae323",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "62b92e3b40f747e79b855e2bba92c636",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "73483d16030040c7874b9ffa43ca2786",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "c3155012f5084d4abfab55112ff33083",
+        "severidade": "alta",
+        "descricao": "A partir do 2\u00BA per\u00EDodo I150, VL_SLD_INI deve igualar VL_SLD_FIN do m\u00EAs anterior."
+      },
+      {
+        "idAchado": "e2986b99181e4cf5a2d46361a8aacceb",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      }
+    ],
+    "analise": "Foram identificadas 7 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "ebab9dd2-ce2e-4b8e-ba35-15dc9d9d1268",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_SALDO_INI_DIF_FIN_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 7128,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 6,
+    "severidades": "alta=6",
+    "achados": [
+      {
+        "idAchado": "31e2dbb2f334477188bbf7bd570f2cfe",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "98d59dbd04764f20a7271baba551b940",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "9b9ea233926340018fa121a189f53c1f",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "9e80201419274d429f96536dfdec1d7f",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "b17c913c8c934b51b6355b4029d1db25",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "f38532578e7546a6a1125e152f1a761f",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      }
+    ],
+    "analise": "Foram identificadas 6 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "f5a39ab2-489e-4a0c-9b5f-5a90d18410ca",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_SOMA_SALDO_FINAL_ERRO.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 7132,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 7,
+    "severidades": "alta=7",
+    "achados": [
+      {
+        "idAchado": "6342e8d40a744c9a8836242ad6d4a1ce",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "7e45afd02c224e2da907453069f1ad0b",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "80cbffcece5445faadfd10788131f932",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "8868e700988a46c88435c117e28972de",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "a05f656a3afc4336987a0309c4a452bf",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "f399a6616e8642518abbb2c7fab53b53",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "fd30bd6df0744788bc71de6bc557c824",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      }
+    ],
+    "analise": "Foram identificadas 7 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "98846d73-42ba-4ce4-b994-9673dec01420",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_SOMA_SALDO_FINAL_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 6128,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 5,
+    "severidades": "alta=5",
+    "achados": [
+      {
+        "idAchado": "4d03af473a034b1fb5e84445eb26dc93",
+        "severidade": "alta",
+        "descricao": "2 contas com superior inexistente no plano."
+      },
+      {
+        "idAchado": "5f6bdf52f913419096e0bc16f10fd5e1",
+        "severidade": "alta",
+        "descricao": "Contador de bloco ou de arquivo n\u00E3o confere."
+      },
+      {
+        "idAchado": "911b9f7c7b364f37b547f463cbb0428f",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "9d693423aec542bd9c25413b2182c72a",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_CRED (campo 07) do I155."
+      },
+      {
+        "idAchado": "c653e670c86c44fbbef524f86438edeb",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      }
+    ],
+    "analise": "Foram identificadas 5 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "b78ca8fd-fabf-45e3-bf44-2c24a226fc1a",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_SOMA_SALDO_INICIAL_ERRO.txt",
+    "kb": 0.4,
+    "tentativas": 1,
+    "ms": 6158,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 5,
+    "severidades": "alta=5",
+    "achados": [
+      {
+        "idAchado": "25934a1585e74ce09a1cfe247f0116c4",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "2af9b7b3f66243939d773241ad6405f8",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "54ac64f22d8f433ea8104e543c5b4d4c",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "65c5994b03a64e5295a17cd1a362a023",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "833c00664dad4cbf9bd5c8ca3a05ee2c",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      }
+    ],
+    "analise": "Foram identificadas 5 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "4b4bff74-d8ea-4dd1-8288-b8356365d028",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_SOMA_SALDO_INICIAL_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 6127,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 3,
+    "severidades": "alta=3",
+    "achados": [
+      {
+        "idAchado": "1c7683c1277a42e2abbc76ee3a297270",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "8a19f7a3f3ae43c2a52daab7fb428a7a",
+        "severidade": "alta",
+        "descricao": "2 contas com superior inexistente no plano."
+      },
+      {
+        "idAchado": "96d0deddc0e440579ee7763174c34b3b",
+        "severidade": "alta",
+        "descricao": "Contador de bloco ou de arquivo n\u00E3o confere."
+      }
+    ],
+    "analise": "Foram identificadas 3 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "b139545b-8b93-46c8-8fa7-b9bf472a6214",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_VALOR_CRED_ERRO.txt",
+    "kb": 0.6,
+    "tentativas": 1,
+    "ms": 7252,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 9,
+    "severidades": "alta=8, media=1",
+    "achados": [
+      {
+        "idAchado": "07da128bd90c452c9453839166fb4a3b",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "20e30825dfe34814803aaad382dd758b",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "2a650183e53e4ea3a56b9cb8f4e03fb3",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "3a850b21faf84f9ba42d9190cb44f7f6",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "438ed2fae3864d66910f338e9c5419e0",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "4939f7d0fe7f41d39918505955f93482",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "53033653446e402194cf2ea4ccb9c65a",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_CRED (campo 07) do I155."
+      },
+      {
+        "idAchado": "6a09d9163ea14cb7ae39f49c341084fd",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "d124ab917f694b1d862ab0c3588d372b",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      }
+    ],
+    "analise": "Foram identificadas 9 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "8f80e9e1-e71a-4a8c-94a1-d5d8af72eacf",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_VALOR_CRED_OK.txt",
+    "kb": 0.6,
+    "tentativas": 1,
+    "ms": 7168,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 7,
+    "severidades": "alta=6, media=1",
+    "achados": [
+      {
+        "idAchado": "23b974f92df4493c9e72aa5ae2a7b194",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "2a128e9cddef45bebc084029ea2b1f31",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "35e18cc67cab4ef9ab5f887a74cb07c8",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "747c627ab65047359eba8d28a244631a",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "7ad9c415e24543f396d4e6c70d978a91",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "c3cf89279de64cee845af7f430092f21",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "d1b22e0f1470419cbdc5d00dac3e0360",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      }
+    ],
+    "analise": "Foram identificadas 7 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "d37fb0e2-7567-4370-a35c-3a4ebc857044",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_VALOR_DEB_ERRO.txt",
+    "kb": 0.6,
+    "tentativas": 1,
+    "ms": 8342,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 9,
+    "severidades": "alta=8, media=1",
+    "achados": [
+      {
+        "idAchado": "16d45a03770242edab2303d24fe31346",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "17d28e83bedc41a6b1c21fb4e0cf6d1a",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "5185ba3e9ff348118aa5623cdc4822cd",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "6d0210c21dd94da58c1d7b0bf8d0d9c6",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "7326761f8d124ae094cfffc82e0de855",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "764f059f6ba0498591ae9aca30c8f8fb",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "b19f3c9dfcf44370bc91a9cff187da35",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "d817ed98d07f48a0a26777fd5afd91ee",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "e7fc0331a04544bdb4961bca51021868",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      }
+    ],
+    "analise": "Foram identificadas 9 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "6724ab0c-f546-456a-b943-d9738919f19e",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_VALOR_DEB_OK.txt",
+    "kb": 0.6,
+    "tentativas": 1,
+    "ms": 7106,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 7,
+    "severidades": "alta=6, media=1",
+    "achados": [
+      {
+        "idAchado": "213e8c4cacde4a169360f64de4634617",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "5b61bf3e0a4844e4b0357111ed16acfe",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "7f1b3124dfcd48abb8ff6956b48c7196",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "81a117aa5db5475691f861d046e7699b",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "937aa154e008431cae8921091dd9b07d",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "96defe4e0fbc45c9ac17a3dd55e08993",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "c78c06d8886541f6b8b4c058325ade5e",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      }
+    ],
+    "analise": "Foram identificadas 7 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "863a7396-5b96-49b8-99e0-db09417d6a61",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_VL_LCTO_CRED_ERRO.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 8187,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 12,
+    "severidades": "alta=11, media=1",
+    "achados": [
+      {
+        "idAchado": "14da80050978480aa4031596b1df2c0a",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "3df63f67f9094b55b168880823f68a20",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "4b3e3d78f24d42cb972606b9762237b5",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos das partidas (I250) deve ser igual ao valor do lan\u00E7amento (VL_LCTO) no registro I200."
+      },
+      {
+        "idAchado": "55f181e15db34734b3e379102a1e1c40",
+        "severidade": "alta",
+        "descricao": "Cada partida I250 deve ter HIST (campo 08) ou COD_HIST_PAD (campo 07) preenchido."
+      },
+      {
+        "idAchado": "7947bc9ed168430dab576670dd34f158",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "895be220e8894032ad1d493b1259622c",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "a3719eee584e49d29a23fafdb573e51c",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "b61cf6fa94c547e28c0acf867b6d935d",
+        "severidade": "alta",
+        "descricao": "Lan\u00E7amento cont\u00E1bil (I200) com d\u00E9bitos e cr\u00E9ditos diferentes."
+      },
+      {
+        "idAchado": "db38e3c6aac64258b34e1c57645c7286",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "e8377ed715f545fb94af669bb0ad5408",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "f491aaab58d549eb8418d2ca3aaa9467",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "fde2976fa711400d9ed4f9152957c928",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      }
+    ],
+    "analise": "Foram identificadas 12 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "5911a9eb-c6ec-43ce-8466-098c47b15508",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_VL_LCTO_DEB_ERRO.txt",
+    "kb": 2.1,
+    "tentativas": 1,
+    "ms": 10136,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 12,
+    "severidades": "alta=10, media=2",
+    "achados": [
+      {
+        "idAchado": "2ed5d6823e834cb0bf20d55c0bbf8235",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "4b4ea69c81ae4d489325c547428713ea",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "4d041d75347940e696664695adc5d67a",
+        "severidade": "media",
+        "descricao": "Sem I157 filho, I155 deve ter ao menos um valor de saldo/movimento diferente de zero."
+      },
+      {
+        "idAchado": "6875b825e2e44d469a3c0de560086626",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "75b568b77d094de08991771ea598ad0d",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "8a136709b85c4dec99d6ceaf9091be6f",
+        "severidade": "alta",
+        "descricao": "Lan\u00E7amento cont\u00E1bil (I200) com d\u00E9bitos e cr\u00E9ditos diferentes."
+      },
+      {
+        "idAchado": "bd8c94cba1274a5b9c25a29cc979b061",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos das partidas (I250) deve ser igual ao valor do lan\u00E7amento (VL_LCTO) no registro I200."
+      },
+      {
+        "idAchado": "c37b3056b8e84ca0b7ddc0c685e395a6",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos das partidas (I250) deve ser igual ao valor do lan\u00E7amento (VL_LCTO) no registro I200."
+      },
+      {
+        "idAchado": "c7d99d36e4d74708bf1cde63cf4bca91",
+        "severidade": "alta",
+        "descricao": "Cada partida I250 deve ter HIST (campo 08) ou COD_HIST_PAD (campo 07) preenchido."
+      },
+      {
+        "idAchado": "d9925c5076fa45e58f965dc09e4682bd",
+        "severidade": "alta",
+        "descricao": "A soma dos cr\u00E9ditos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_CRED (campo 07) do I155."
+      },
+      {
+        "idAchado": "fca6ddbf4be24b999548a75f6f619989",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "ff1293acf78a48eaa8709d89202439e4",
+        "severidade": "alta",
+        "descricao": "Contador de bloco ou de arquivo n\u00E3o confere."
+      }
+    ],
+    "analise": "Foram identificadas 12 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "7066e36e-1594-4288-a6b3-e6b4de3e6a2a",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_VL_LCTO_DEB_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 8156,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 10,
+    "severidades": "alta=9, media=1",
+    "achados": [
+      {
+        "idAchado": "04f8e567af0d4386baeef101b2451395",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "0e21f02705cb43b78ec50bffb542e6c8",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "1576d6c9da2d467fab1de5f3eb7d5b3d",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "295143b097cd488695ec61119f8f551b",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "3f726979dfc54bb0b73ad2cb78466599",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "5785ea5cc2ec4dfd8b6b089394f43f0d",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "7820bf8764044499a6008a69d3dc0d64",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_INI do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "981411523ad34c36a9ffbd94531640a4",
+        "severidade": "alta",
+        "descricao": "A soma dos VL_SLD_FIN do per\u00EDodo (I155), com D/C, deve ser zero."
+      },
+      {
+        "idAchado": "ecaa635226c74277bee354a2dfc8d6e9",
+        "severidade": "alta",
+        "descricao": "Por per\u00EDodo I150, a soma dos VL_DEB deve igualar a soma dos VL_CRED nos I155."
+      },
+      {
+        "idAchado": "ef2d871953414c2eb2f5df93f32d4638",
+        "severidade": "alta",
+        "descricao": "Cada partida I250 deve ter HIST (campo 08) ou COD_HIST_PAD (campo 07) preenchido."
+      }
+    ],
+    "analise": "Foram identificadas 10 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "bb738a27-acf7-4ef3-a1b4-85224bfb8356",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_VL_LCTO_ESC_AUXILIAR_ERRO.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 8107,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 9,
+    "severidades": "media=2, alta=7",
+    "achados": [
+      {
+        "idAchado": "04aeee488cf94b30b93f93287320c7a0",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "057eeef0bcb74d40a598d0a63b0a70ea",
+        "severidade": "media",
+        "descricao": "Na escritura\u00E7\u00E3o auxiliar (IND_ESC=A), a soma dos d\u00E9bitos ou dos cr\u00E9ditos (I250) deve igualar o VL_LCTO (I200)."
+      },
+      {
+        "idAchado": "14ebea63c6d4481fbad45ba707f2e88d",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "173e4ecfb4124352b5987e740980d104",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      },
+      {
+        "idAchado": "3679283dade64214b47bbfe674b1a8dc",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "4233be1970544ec4aea707e25aa67608",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "6d754d15a2ee4515988a189e73e8705e",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "e37a56eba1d04c41949ffb8a148da6ad",
+        "severidade": "alta",
+        "descricao": "Cada partida I250 deve ter HIST (campo 08) ou COD_HIST_PAD (campo 07) preenchido."
+      },
+      {
+        "idAchado": "f09f16aad4614a37bbcb69fb4a0062c0",
+        "severidade": "alta",
+        "descricao": "Lan\u00E7amento cont\u00E1bil (I200) com d\u00E9bitos e cr\u00E9ditos diferentes."
+      }
+    ],
+    "analise": "Foram identificadas 9 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "7d2fcc25-7fc7-454e-91ea-06c6e5b4efdc",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870",
+      "Refer\u00EAncia no manual: Documento (parte 3)"
+    ]
+  },
+  {
+    "arquivo": "PVA_REGRA_VALIDACAO_VL_LCTO_ESC_AUXILIAR_OK.txt",
+    "kb": 0.5,
+    "tentativas": 1,
+    "ms": 8110,
+    "http": 200,
+    "ok": true,
+    "status": "parcial",
+    "qtdAchados": 8,
+    "severidades": "alta=7, media=1",
+    "achados": [
+      {
+        "idAchado": "1f7ec975b39247208b7811145c843ddc",
+        "severidade": "alta",
+        "descricao": "VL_SLD_FIN deve igualar VL_SLD_INI \u002B VL_DEB \u2212 VL_CRED, respeitando IND_DC_INI e IND_DC_FIN."
+      },
+      {
+        "idAchado": "3c8bc337c50244d8a6ad3d5b1cd16190",
+        "severidade": "alta",
+        "descricao": "Conta com superior inexistente no plano."
+      },
+      {
+        "idAchado": "5078beb9b82446a49e41899cd54998a9",
+        "severidade": "alta",
+        "descricao": "Cada partida I250 deve ter HIST (campo 08) ou COD_HIST_PAD (campo 07) preenchido."
+      },
+      {
+        "idAchado": "84c01c0ee8af49338de5481bda3dc4e1",
+        "severidade": "alta",
+        "descricao": "Contadores do Bloco I (I990) e do arquivo (9999) n\u00E3o conferem."
+      },
+      {
+        "idAchado": "9d361e1fa2974fffbc23220d09963a43",
+        "severidade": "alta",
+        "descricao": "DT_INI e DT_FIN (I150) devem pertencer ao mesmo m\u00EAs."
+      },
+      {
+        "idAchado": "a9990ebcd4f64f5eaf5cb10fbfd08bf1",
+        "severidade": "alta",
+        "descricao": "Lan\u00E7amento cont\u00E1bil (I200) com d\u00E9bitos e cr\u00E9ditos diferentes."
+      },
+      {
+        "idAchado": "e78c1e5bff574ee29b9c0e94660440e5",
+        "severidade": "media",
+        "descricao": "Lan\u00E7amento normal (IND_LCTO=N) com menos de 2 partidas a d\u00E9bito e menos de 2 a cr\u00E9dito (I250)."
+      },
+      {
+        "idAchado": "fed3d3d1892649c4b0bc2653c9530fa4",
+        "severidade": "alta",
+        "descricao": "A soma dos d\u00E9bitos dos lan\u00E7amentos por per\u00EDodo e conta deve igualar VL_DEB (campo 06) do I155."
+      }
+    ],
+    "analise": "Foram identificadas 8 inconsist\u00EAncia(s) na valida\u00E7\u00E3o ECD.",
+    "executionId": "5b19b39c-3345-46f0-a129-fd8117bf0492",
+    "observacoes": [
+      "1 arquivo ECD analisado.",
+      "Leiaute detectado: LECD",
+      "Manual de refer\u00EAncia: MAN-b3d5b870"
+    ]
+  }
+]
